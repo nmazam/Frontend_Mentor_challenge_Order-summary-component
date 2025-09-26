@@ -1,0 +1,190 @@
+:root{
+    /*Colores Primarios*/
+    --color-blue100: hsl(225, 100%, 94%);
+    --color-blue700: hsl(245, 75%, 52%);
+    --color-white: hsl(0, 0%, 100%);
+
+    /*Colores Neutrales*/
+    --color-blue50: hsl(225, 100%, 98%);
+    --color-gray600: hsl(224, 23%, 55%);
+    --color-blue950: hsl(223, 47%, 23%);
+
+    /*funtes*/
+    --font-RedHatDisplay: "Red Hat Display", sans-serif;
+
+}
+
+@font-face {
+    font-family: "Red Hat Display";
+    src: url(../fonts/Red_Hat_Display/RedHatDisplay-VariableFont_wght.ttf);
+    font-style: normal;
+}
+
+html{
+    font-size: 62.5%;
+    font-family: var(--font-RedHatDisplay);
+}
+
+body{
+    min-height: 100vh ;
+    background-image: url('/images/pattern-background-mobile.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: var(--color-blue100);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.container__card{
+    background-color: var(--color-white);
+    display: flex;
+    flex-direction: column;
+    max-width: 35rem;
+    min-height: auto;
+    border-radius: 2rem;
+}
+
+.image__header{
+    width: 100%;
+    border-radius: 2rem 2rem 0 0;
+}
+
+.image__hero{
+    display: block;
+    border-radius: 2rem 2rem 0 0;
+    width: 100%;
+    height: auto;
+}
+
+.content__card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-grow: 1;
+    padding: 2rem 2rem 1rem 2rem;
+    gap: 2.5rem;
+}
+
+.card-sumary__description{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin: 1rem;
+
+}
+
+.description__title{
+    font-size: 2.4rem;
+    font-weight: 900;
+}
+
+.description__review{
+    font-size: 1.6rem;
+    font-weight: 500;
+    line-height: 1.6;
+    color: var(--color-gray600);
+    text-align: center;
+}
+
+.content-details__price{
+    width: 100%;
+    background-color: var(--color-blue50);
+    display:flex;
+    justify-content:space-between ;
+    align-items: center;
+    padding: 1.3rem;
+    border-radius: 1.5rem;
+}
+
+.content-details__subscription{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.container__price-subscription{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+.plan__subscription,
+.price__subscription,
+.link__change{
+    font-size: 1.4rem;
+}
+
+.plan__subscription{
+    font-weight: 900;
+}
+
+.price__subscription{
+    font-weight: 700;
+    color: var(--color-gray600);
+}
+
+.link__change{
+    font-weight: 700;
+    text-decoration:underline;
+    transition: all 0.3s ease-in-out;
+}
+
+.link__change:hover{
+    text-decoration: none;
+    opacity: 0.7;
+}
+
+.container-details__button{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.7rem;
+}
+
+.button__pay,
+.button__cancel{
+    border: none;
+    padding: 1.5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.button__pay{
+    border-radius: 1rem;
+    background-color: var(--color-blue700);
+    color: var(--color-white);
+    box-shadow: 0 10px 15px rgba(36, 37, 47, 0.2);
+    transition: all 0.3s ease-in-out;
+}
+
+.button__pay:hover{
+    background-color: hsl(245, 83%, 68%);
+    cursor: pointer;
+    opacity:0.7;
+    box-shadow: 0 8px 12px rgba(36, 37, 47, 0.25); 
+    
+}
+
+.button__cancel{
+    color: var(--color-gray600);
+    background-color: var(--color-white);
+    transition: all 0.3s ease-in-out;
+}
+
+.button__cancel:hover{
+    cursor: pointer;
+    color: var(--color-blue700);
+    
+}
+
+@media (min-width:600px){
+    body{
+    background-image: url('/images/pattern-background-desktop.svg');
+   
+    }
+}
